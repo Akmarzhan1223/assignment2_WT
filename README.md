@@ -42,5 +42,5 @@ A request enters app.js, where middleware runs in order: requestId sets req.id a
 7. Manual logger with `res.on('finish')` → still custom, but registered as middleware.
 
 ## AI usage statement
-AI tools (DeepSeek) were used for code review and debugging assistance.
+AI Tools were used for code review and debugging assistance.
 
